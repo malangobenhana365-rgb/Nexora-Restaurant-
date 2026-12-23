@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="NEXORA Restaurant - Gestion et suivi des commandes">
+  <title>NEXORA Restaurant</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="brand">
+      <img class="brand-logo" src="/nexora-logo.webp" alt="Logo NEXORA Restaurant">
+      <div class="brand-copy">
+        <p class="eyebrow">TOWER SKY DIGITAL</p>
+        <h1>NEXORA <span>RESTAURANT</span></h1>
+        <p class="tagline">Innover aujourd’hui, bâtir demain.</p>
+      </div>
+      <button type="button" id="platform-admin-trigger" class="platform-admin-trigger" aria-label="Administration" title="Maintenir 10 secondes pour ouvrir l’administration">☰</button>
+    </header>
+
+    <div id="main-view"></div>
+    <p id="selection-feedback" class="feedback" role="status" aria-live="polite" hidden></p>
+
+    <footer>
+      <span>Tower Sky Digital</span>
+      <span>Moins de désordre, plus de coordination.</span>
+    </footer>
+  </main>
+  <script src="/qrcode.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
