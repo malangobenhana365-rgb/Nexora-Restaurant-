@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050607">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/icons/nexora-192.png">
+  <meta name="description" content="NEXORA Restaurant - Gestion et suivi des commandes">
+  <title>NEXORA Restaurant</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="brand">
+      <img class="brand-logo" src="/nexora-logo.webp" alt="Logo NEXORA Restaurant">
+      <div class="brand-copy">
+        <p class="eyebrow">TOWER SKY DIGITAL</p>
+        <h1>NEXORA <span>RESTAURANT</span></h1>
+        <p class="tagline">Innover aujourd’hui, bâtir demain.</p>
+      </div>
+      <button type="button" id="platform-admin-trigger" class="platform-admin-trigger" aria-label="Administration" title="Maintenir 10 secondes pour ouvrir l’administration">☰</button>
+    </header>
+
+    <div id="main-view"></div>
+    <p id="selection-feedback" class="feedback" role="status" aria-live="polite" hidden></p>
+
+    <footer>
+      <span>Tower Sky Digital</span>
+      <span>Moins de désordre, plus de coordination.</span>
+    </footer>
+  </main>
+  <section id="install-prompt" class="install-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="install-title">
+    <div class="install-card">
+      <img src="/icons/nexora-192.png" alt="" class="install-icon">
+      <p class="eyebrow">TOWER SKY DIGITAL</p>
+      <h2 id="install-title">Installer NEXORA Restaurant</h2>
+      <p id="install-description">Téléchargez NEXORA sur votre téléphone pour retrouver l’application facilement depuis votre écran d’accueil.</p>
+      <button type="button" id="install-now" class="primary-button">Installer l’application</button>
+      <button type="button" id="install-later" class="text-button install-later">Continuer sur le navigateur</button>
+      <p id="install-help" class="install-help" hidden>Si l’installation automatique n’est pas proposée : ouvrez le menu ⋮ de votre navigateur, puis choisissez « Installer l’application » ou « Ajouter à l’écran d’accueil ».</p>
+    </div>
+  </section>
+  <script src="/qrcode.js"></script>
+  <script src="/app.js"></script>
+  <script src="/install.js"></script>
+</body>
+</html>
