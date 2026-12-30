@@ -1,1 +1,0 @@
-require('../env').load(); const db=require('../db'); (async()=>{try{const r=await db.connect(); await db.flush(); console.log('NEXORA storage:',r.mode); await db.close();}catch(e){console.error(e.message);process.exit(1)}})();
